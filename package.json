@@ -1,0 +1,24 @@
+{
+  "name": "0pub-chat",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/cli.js",
+  "bin": {
+    "0pub-chat": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "tsx src/cli.ts",
+    "lint": "tsc --noEmit",
+    "dev": "tsx src/cli.ts"
+  },
+  "keywords": ["cli", "chat", "ai", "openai"],
+  "author": "ingrrrr",
+  "license": "ISC",
+  "description": "Bot de chat com IA no terminal - CLI interativa em TypeScript",
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "tsx": "^4.21.0",
+    "typescript": "^6.0.2"
+  }
+}
